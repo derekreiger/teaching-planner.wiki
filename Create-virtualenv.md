@@ -1,1 +1,1 @@
-% virtualenv env1
+$ virtualenv env1
