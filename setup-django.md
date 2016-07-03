@@ -1,1 +1,1 @@
-$ ./bin/setup-django
+$ setup-django
