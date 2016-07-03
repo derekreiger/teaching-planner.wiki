@@ -1,1 +1,1 @@
-git clone git@github.com:derekreiger/teaching-planner planner
+git clone git@github.com:derekreiger/teaching-planner
